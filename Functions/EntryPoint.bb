@@ -1,5 +1,7 @@
+Dialect "secure"
+
 Function EntryPoint%()
-    apptitle("Tricycle Racers", "")
+    apptitle("Tricycle Racers CE", "")
     hidepointer()
     Dim playerkey%($01, $04)
     Dim playercontrol%($01)
@@ -116,7 +118,7 @@ Function EntryPoint%()
     scancodename($A1) = "Calculator"
     scancodename($A2) = "Play/Pause"
     scancodename($A4) = "Media Stop"
-    scancodename($AE) = "Volume down"
+    scancodename($AE) = "Volume Down"
     scancodename($B0) = "Volume Up"
     scancodename($B2) = "Web Home"
     scancodename($B3) = ","
@@ -149,7 +151,7 @@ Function EntryPoint%()
     scancodename($EB) = "My Computer"
     scancodename($EC) = "Mail"
     scancodename($ED) = "Media Select"
-    Dim languagetext$($5A, $01)
+    Dim languagetext$($64, $01)
     fadecomplete = $01
     Dim gamepowerup.alphagadget($02)
     Dim startlightcube%($03)
@@ -164,11 +166,11 @@ Function EntryPoint%()
     Dim worldambientcolor%($09, $02)
     Dim worldlightcolor%($09, $02)
     Dim worldcyclelightalpha#($09)
-    Dim playerheadtexture%($09)
-    Dim playerbodytexture%($09)
-    Dim playercharacterr%($09)
-    Dim playercharacterg%($09)
-    Dim playercharacterb%($09)
+    Dim playerheadtexture%($0A)
+    Dim playerbodytexture%($0A)
+    Dim playercharacterr%($0A)
+    Dim playercharacterg%($0A)
+    Dim playercharacterb%($0A)
     Dim playertriketexture%($00)
     menucustomlaps = $05
     Dim weaponentity%($64)
@@ -188,6 +190,7 @@ Function EntryPoint%()
     Dim particlequadassigned%($00)
     Dim lightdirectx%($06)
     seedrnd(millisecs())
+    ; TODO: framerate config and proper delta time
     gamefps = $32
     screenmodenew()
     languagenew("Language\0")
@@ -195,6 +198,8 @@ Function EntryPoint%()
     collisions($02, $03, $02, $02)
     collisions($02, $04, $02, $02)
     loadingscreen()
+    music = loadsound("sounds\music.ogg")
+    loopsound(music)
     Repeat
         Select menunew()
             Case $00

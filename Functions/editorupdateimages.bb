@@ -1,32 +1,32 @@
 Function editorupdateimages%()
     Local local0.alphagadget
     Local local1%
-    local0 = alphagadget("trackgroundimage")
+    local0 = alphagethandle("trackgroundimage")
     If (tracktexture <> $00) Then
-        local1 = getbrushtexture(tracktexture, $00)
+        local1 = GetBrushTexture(tracktexture, $00)
         If (local1 <> $00) Then
-            entitytexture(local0\Field17[$00], local1, $00, $00)
+            EntityTexture(local0\e[$00], local1, $00, $00)
         EndIf
     EndIf
-    local0 = alphagadget("trackwallimage")
+    local0 = alphagethandle("trackwallimage")
     If (trackwalltexture <> $00) Then
-        local1 = getbrushtexture(trackwalltexture, $00)
+        local1 = GetBrushTexture(trackwalltexture, $00)
         If (local1 <> $00) Then
-            entitytexture(local0\Field17[$00], local1, $00, $00)
+            EntityTexture(local0\e[$00], local1, $00, $00)
         EndIf
     EndIf
-    local0 = alphagadget("tracklightsimage")
+    local0 = alphagethandle("tracklightsimage")
     If (tracklighttype = $FFFFFFFF) Then
-        entityblend(local0\Field17[$00], $00)
+        EntityBlend(local0\e[$00], $00)
     Else
         If (editortracklighttexture <> $00) Then
-            freetexture(editortracklighttexture)
+            FreeTexture(editortracklighttexture)
             editortracklighttexture = $00
         EndIf
-        editortracklighttexture = loadtexture((("Gfx\light" + (Str tracklighttype)) + ".png"), $01)
+        editortracklighttexture = LoadTexture((("Gfx\light" + (Str tracklighttype)) + ".png"), $01)
         If (editortracklighttexture <> $00) Then
-            entitytexture(local0\Field17[$00], editortracklighttexture, $00, $00)
-            entityblend(local0\Field17[$00], $01)
+            EntityTexture(local0\e[$00], editortracklighttexture, $00, $00)
+            EntityBlend(local0\e[$00], $01)
         EndIf
     EndIf
     Return $00

@@ -26,7 +26,7 @@ Function weaponnew.weapon(arg0%, arg1.player)
             local0\Field2 = (local0\Field2 + 2.0)
             local0\Field9 = emitternew(weaponemittertype($00), local0\Field1, local0\Field2, local0\Field3, $00, local0\Field7, 0.0, 0.0, 0.0)
             If (gamesound($00) <> $00) Then
-                emitsound(gamesound($00), local0\Field7)
+                ChannelVolume(emitsound(gamesound($00), local0\Field7), gamevolume)
             EndIf
         Case $03
             turnentity(arg1\Field4, 0.0, -3.0, 0.0, $00)
@@ -53,11 +53,11 @@ Function weaponnew.weapon(arg0%, arg1.player)
             EndIf
             local0\Field9 = emitternew(weaponemittertype($02), local0\Field1, local0\Field2, local0\Field3, $00, $00, 0.0, 0.0, 0.0)
             If (gamesound($01) <> $00) Then
-                emitsound(gamesound($01), local0\Field7)
+                ChannelVolume(emitsound(gamesound($01), local0\Field7), gamevolume)
             EndIf
         Case $06
             If (gamesound($03) <> $00) Then
-                emitsound(gamesound($03), local0\Field7)
+                ChannelVolume(emitsound(gamesound($03), local0\Field7), gamevolume)
             EndIf
         Case $07
             local0\Field11\Field39 = $01

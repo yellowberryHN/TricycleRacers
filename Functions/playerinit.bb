@@ -9,7 +9,7 @@ Function playerinit%()
     Local local7%
     Local local8%
     playerclear()
-    For local0 = $00 To $09 Step $01
+    For local0 = $00 To $0A Step $01
         playerheadtexture(local0) = loadtexture((("Models\head" + (Str local0)) + ".png"), $09)
         playerbodytexture(local0) = loadtexture((("Models\body" + (Str local0)) + ".png"), $09)
     Next
@@ -70,7 +70,7 @@ Function playerinit%()
     playerpivot = createpivot($00)
     playerdirtemitter = emittertypenew($00, $01, 200.0, 300.0, $27, $1F, $17, $FFFFFFFE, $FFFFFFFF, $FFFFFFFF, 0.75, -0.025, 3.0, 3.0, 0.5, 0.0, 0.3, -0.01, 0.01, 0.0, 0.01, 0.02, 0.0)
     Restore DATA_000001C0
-    For local0 = $00 To $09 Step $01
+    For local0 = $00 To $0A Step $01
         Read playercharacterr(local0)
         Read playercharacterg(local0)
         Read playercharacterb(local0)

@@ -8,6 +8,7 @@ Function menusaveoptions%(arg0$)
     EndIf
     writeline(local0, "TrikeRacerOptions")
     writefloat(local0, gamevolume)
+    writefloat(local0, musicvolume)
     For local1 = $00 To $01 Step $01
         For local2 = $00 To $04 Step $01
             writeint(local0, playerkey(local1, local2))

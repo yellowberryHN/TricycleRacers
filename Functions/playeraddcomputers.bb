@@ -7,7 +7,7 @@ Function playeraddcomputers%(arg0%)
     For local0 = $01 To arg0 Step $01
         Repeat
             local1 = $01
-            local2 = rand($00, $09)
+            local2 = rand($00, $0A)
             local3 = $00
             For local4 = Each player
                 local3 = (local3 + $01)

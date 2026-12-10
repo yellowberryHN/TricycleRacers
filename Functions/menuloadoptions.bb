@@ -12,6 +12,7 @@ Function menuloadoptions%(arg0$)
         Return $00
     EndIf
     gamevolume = readfloat(local0)
+    musicvolume = readfloat(local0)
     For local1 = $00 To $01 Step $01
         For local2 = $00 To $04 Step $01
             playerkey(local1, local2) = readint(local0)

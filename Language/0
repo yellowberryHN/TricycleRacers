@@ -71,8 +71,11 @@ Select fire key
 selectkey
 Select key...
 ;
-volume
+gvolume
 Sound volume
+;
+mvolume
+Music volume
 ;
 1player
 Select one player game

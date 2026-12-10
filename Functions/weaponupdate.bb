@@ -66,7 +66,7 @@ Function weaponupdate%()
                 If ((((local2 <> $00) Or (millisecs() > (local0\Field8 + $BB8))) Or (local3 = $01)) <> 0) Then
                     emitternew(weaponemittertype($01), local0\Field1, local0\Field2, local0\Field3, $1F4, $00, 0.0, 0.0, 0.0)
                     If (gamesound($02) <> $00) Then
-                        emitsound(gamesound($02), local0\Field7)
+                        ChannelVolume(emitsound(gamesound($02), local0\Field7), gamevolume)
                     EndIf
                     For local4 = Each player
                         If (local4\Field39 = $00) Then
@@ -107,7 +107,7 @@ Function weaponupdate%()
                 If (local3 = $01) Then
                     emitternew(weaponemittertype($01), local0\Field1, local0\Field2, local0\Field3, $1F4, $00, 0.0, 0.0, 0.0)
                     If (gamesound($02) <> $00) Then
-                        emitsound(gamesound($02), local0\Field7)
+                        ChannelVolume(emitsound(gamesound($02), local0\Field7), gamevolume)
                     EndIf
                     For local4 = Each player
                         If (local4\Field39 = $00) Then
