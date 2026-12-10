@@ -1,0 +1,18 @@
+Type weapon
+    Field Field0%
+    Field Field1#
+    Field Field2#
+    Field Field3#
+    Field Field4#
+    Field Field5#
+    Field Field6#
+    Field Field7%
+    Field Field8%
+    Field Field9.emitter
+    Field Field10.emitter
+    Field Field11.player
+    Field Field12#
+    Field Field13%
+    Field Field14.player
+    Field Field15%
+End Type
