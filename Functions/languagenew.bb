@@ -8,7 +8,7 @@ Function languagenew%(arg0$)
         Return $00
     EndIf
     While (eof(local0) = $00)
-        If (local1 <= $5A) Then
+        If (local1 <= $64) Then
             local2 = readline(local0)
             If (local2 <> "") Then
                 If (left(local2, $01) <> ";") Then
