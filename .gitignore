@@ -4,4 +4,6 @@ Setup.ini
 
 # don't push built exes
 /*.exe
+
+# don't push backup files from Blitz3D IDE
 *.bb_bak*

@@ -20,11 +20,21 @@ Global gamerace.gamerace
 Global gameraceover%
 Global gamestarttimer%
 Global gametype%
-Global gamevolume#
+
 Global gameworldchampionshipimage%
+Global player1.player
+Global player1character%
+Global player1name$
+Global player2.player
+Global player2character%
+Global player2name$
 
 Dim gamepowerup.alphagadget($02)
 Dim gamesound%($0A)
+Dim startlightcube%($03)
+Dim startlight%($02)
+Dim playerkey%($01, $04)
+Dim playercontrol%($01)
 
 Function gamedelete%()
     Local local0%

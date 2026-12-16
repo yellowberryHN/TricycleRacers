@@ -1,5 +1,11 @@
 Dialect "secure"
 
+Global click%
+Global clickrot%
+Global clickx%
+Global clicky%
+Global curobject.obj
+Global curpowerup.powerup
 Global editorcamera%
 Global editorcamerapivot%
 Global editorground%
@@ -9,6 +15,13 @@ Global editorloadsave%
 Global editorskytexture%
 Global editortracklighttexture%
 Global editortracklighttype%
+Global lastz%
+Global rotx#
+Global roty#
+Global speedz%
+Global xpos#
+Global zoom#
+Global zpos#
 
 Function editordelete%()
     loadingscreen()

@@ -10,6 +10,8 @@ Global fadegreen%
 Global fadered%
 Global fadetimer%
 
+fadecomplete = 1
+
 Function fadedelete%()
     If (fadeentity <> $00) Then
         freeentity(fadeentity)
